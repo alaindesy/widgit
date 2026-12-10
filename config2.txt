@@ -1,1 +1,2 @@
 fichier config2
+nouvelle ligne bla bla bla
